@@ -1,3 +1,5 @@
+![logo](https://github.com/naved255/naved255/blob/main/banner_git.jpg)
+
 # 💫 About Me:
 I am a B.Tech Computer Science and Engineering (Data Science) student at Jamia Millia Islamia, New Delhi, passionate about building intelligent and scalable software solutions. I have hands-on experience in the MERN stack (MongoDB, Express.js, React, and Node.js) and am currently deepening my expertise in Machine Learning, Deep Learning, and Reinforcement Learning through practical AI/ML projects. I enjoy solving real-world problems, continuously learning emerging technologies, and developing impactful applications. I am seeking an AI/ML or Full-Stack internship where I can apply my skills, gain industry experience, and contribute to innovative projects.
 
